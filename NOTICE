@@ -1,0 +1,14 @@
+arraykit is a small demo library assembled from functions of four open-source projects. Each keeps its
+own licence and copyright notice, reproduced in full in licenses/.
+
+arraykit/matching.py: librosa 0.10.1, librosa/util/matching.py, ISC (licenses/librosa.txt).
+arraykit/ranking.py, arraykit/features.py: scikit-learn 1.2.2, sklearn/metrics/_ranking.py and
+sklearn/inspection/_partial_dependence.py, BSD-3-Clause (licenses/scikit-learn.txt).
+arraykit/optical_flow.py: scikit-image 0.22.0, skimage/registration/_optical_flow.py, BSD-3-Clause
+(licenses/scikit-image.txt).
+arraykit/coercion.py: lmfit 1.2.2, lmfit/minimizer.py, BSD-3-Clause (licenses/lmfit.txt).
+
+Changes: docstrings trimmed and input validation simplified; numba decorator and type hints removed from
+match_events; auc's memmap branch removed; categorical_mask is the categorical-feature block of
+partial_dependence; local_flow is one iteration of _ilk without image warping. The numpy calls in the
+excerpted code are otherwise unchanged. The tests, _get_feature_index and mean_flow are new.
